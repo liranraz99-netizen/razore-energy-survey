@@ -298,3 +298,5 @@ body{padding-bottom:84px}
 .prose ol.steps li::before{content:counter(n);position:absolute;inset-inline-start:0;top:0;display:grid;place-items:center;width:2rem;height:2rem;border-radius:50%;background:var(--sun);color:#1D2421;font-weight:800}
 
 .trust-line span::before{content:"✓";margin-inline-end:.35rem;color:var(--sun);font-weight:800}
+
+.rz-logo{width:36px!important;height:36px!important;max-width:none!important;flex:none;display:inline-block;vertical-align:middle;margin-inline-end:8px;border-radius:9px}

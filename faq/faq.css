@@ -35,3 +35,5 @@
 .faqx-card{border:1px solid #d5dfda;border-radius:8px;padding:1rem;background:#fff}
 .faqx-card p{margin:0;color:#2b3632;font-size:.98rem}
 @media (max-width:600px){.faqx-toc ol{columns:1}.faqx{padding:1rem .9rem 2rem}}
+
+.rz-logo{width:36px!important;height:36px!important;max-width:none!important;flex:none;display:inline-block;vertical-align:middle;margin-inline-end:8px;border-radius:9px}
